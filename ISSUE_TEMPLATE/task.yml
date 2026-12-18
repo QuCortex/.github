@@ -1,0 +1,33 @@
+name: Engineering / Analysis Task
+description: Track a technical, analysis, design, QA, or documentation task.
+title: "[Task]: "
+labels: ["task"]
+body:
+  - type: dropdown
+    id: track
+    attributes:
+      label: Team Track
+      options:
+        - Analysis
+        - Backend
+        - Web
+        - Mobile
+        - QA
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Task Details & Scope
+      description: Outline the deliverables and constraints for this task.
+    validations:
+      required: true
+  - type: textarea
+    id: dod
+    attributes:
+      label: Definition of Done
+      placeholder: |
+        - [ ] Deliverable completed and verified
+        - [ ] Reviewed and merged
+    validations:
+      required: true
